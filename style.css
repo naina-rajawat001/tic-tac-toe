@@ -70,7 +70,21 @@ body {
     padding: 10px 20px;
     border-radius: 8px;
     font-size: 1.75rem;
+    font-weight: 700;
+    background-color:rgb(161, 34, 34);
+    border: none;
+    box-shadow: 0 0 10px rgb(39, 27, 27)
+}
 
+
+.green {
+    background-color: green;
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-size: 1.75rem;
+    font-weight: 700;
+    border: none;
+    box-shadow: 0 0 10px rgb(39, 27, 27)
 }
 
 .main-game-box {
@@ -90,6 +104,7 @@ body {
     font-size: 1.75rem;
     font-weight: 700;
     color: rgb(66, 66, 66);
+    text-align: center;
 }
 
 
